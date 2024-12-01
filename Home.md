@@ -15,17 +15,17 @@ managing movie bookings. Users can add movies, list them and update or delete. T
 ### Usage
 Once the application is running, you will see a menu with the following options:
 
-1. Add a movie
-2. List all movies
-3. Update a movie
-4. Delete a movie
-5. Search movies
-6. Book a movie
-7. List all bookings
-8. Cancel a booking
-9. Save movies
-10. Load movies
-11. Exit
+-1. Add a movie
+-2. List all movies
+-3. Update a movie
+-4. Delete a movie
+-5. Search movies
+-6. Book a movie
+-7. List all bookings
+-8. Cancel a booking
+-9. Save movies
+-10. Load movies
+-11. Exit
 
 ### Features
 -Add a movie
@@ -49,17 +49,17 @@ Once the application is running, you will see a menu with the following options:
 ## Controllers
 ### MoviesApi
 
-**fun addMovie(movie: Movie): List<Movie>**
-**fun listMovies(): String**
-**fun deleteMovie(indexToDelete: Int): Movie?**
-**fun updateMovie(indexToUpdate: Int, movies: Movie?): Boolean**
-**fun searchByMovie(searchString: String): String**
-**fun numberOfOrders(): Int**
-**fun bookMovie(customerName: String, movieIndex: Int): Boolean**
-**fun listBookings(): String**
-**fun deleteBooking(customerName: String): Boolean**
-**@Throws(Exception::class) fun load()**
-**@Throws(Exception::class) fun store()**
+-**fun addMovie(movie: Movie): List<Movie>**
+-**fun listMovies(): String**
+-**fun deleteMovie(indexToDelete: Int): Movie?**
+-**fun updateMovie(indexToUpdate: Int, movies: Movie?): Boolean**
+-**fun searchByMovie(searchString: String): String**
+-**fun numberOfOrders(): Int**
+-**fun bookMovie(customerName: String, movieIndex: Int): Boolean**
+-**fun listBookings(): String**
+-**fun deleteBooking(customerName: String): Boolean**
+-**@Throws(Exception::class) fun load()**
+-**@Throws(Exception::class) fun store()**
 
 
 

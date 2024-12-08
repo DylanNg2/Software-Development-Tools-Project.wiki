@@ -42,12 +42,14 @@ Once the application is running, you will see a menu with the following options:
 # Api Reference
 ## Classes
 ### Movie
--**data class Movie (var name: String, var showTime: String, var isMovieArchived: Boolean)**data class Movie (var name: String, var showTime: String, var isMovieArchived: Boolean)
--**
+- **data class Movie (var name: String, var showTime: String, var isMovieArchived: Boolean)**data class Movie (var name: String, var showTime: String, var isMovieArchived: Boolean)
+- **
     data class Booking(val customerName: String, val movie: Movie)
 **
 
 ## Controllers
+
+
 ### MoviesApi
 
 - **fun addMovie(movie: Movie): List<Movie>**

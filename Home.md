@@ -21,10 +21,11 @@ Once the application is running, you will see a menu with the following options:
 - 4. Delete a movie
 - 5. Search movies
 - 6. Book a movie
-- 7. List all bookings
-- 8. Cancel a booking
-- 9. Save movies
-- 10. Load movies
+- 7.Search Movie
+- 8. List all bookings
+- 9. Cancel a booking
+- 10. Save movies
+- 11. Load movies
 - 11. Exit
 
 ### Features
